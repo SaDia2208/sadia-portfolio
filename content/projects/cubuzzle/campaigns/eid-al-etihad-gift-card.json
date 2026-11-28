@@ -1,0 +1,23 @@
+{
+  "brand": "cubuzzle",
+  "category": "campaigns",
+  "title": "Eid Al Etihad — AED 55 gift card",
+  "cover": "/assets/cubuzzle/campaigns/eid-al-etihad-gift-card.webp",
+  "objective": "Eid Al Etihad offer (2–6 December 2026): an AED 55 gift card for in-store visitors, celebrating 55 years of UAE unity.",
+  "items": [
+    {
+      "type": "image",
+      "file": "/assets/cubuzzle/campaigns/eid-al-etihad-gift-card.webp",
+      "caption": "Offer poster",
+      "alt": "Eid Al Etihad poster with speed cubes, a timer, lube and stacking cups on podiums and an AED 55 gift card offer"
+    }
+  ],
+  "description": "Festive in-store offer poster for the UAE national day.",
+  "contribution": "Campaign poster design",
+  "status": "published",
+  "date": "2026-11-28",
+  "tools": [],
+  "tags": [],
+  "order": 5,
+  "featured": false
+}

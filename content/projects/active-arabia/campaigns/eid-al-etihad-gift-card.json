@@ -1,0 +1,77 @@
+{
+  "brand": "active-arabia",
+  "category": "campaigns",
+  "title": "Eid Al Etihad — AED 55 gift card campaign",
+  "cover": "/assets/active-arabia/campaigns/eid-al-etihad-main.webp",
+  "objective": "Eid Al Etihad offer (2–6 December 2026): an AED 55 gift card for in-store visitors, celebrating 55 years of UAE unity. Redeemable in-store on purchases above AED 300.",
+  "items": [
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-main.webp",
+      "caption": "Main offer poster",
+      "alt": "Children playing with toys under an Eid Al Etihad AED 55 gift card offer, 2–6 December 2026"
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-bilibo-midi.webp",
+      "caption": "Bilibo Midi",
+      "alt": "Child sitting in a red Bilibo Midi: \"Sit, spin, rock and balance\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-tin-throwing.webp",
+      "caption": "Tin Throwing",
+      "alt": "Two children playing BS Toys Tin Throwing: \"Aim, throw & score\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-plui-rain-cloud.webp",
+      "caption": "Plüi Rain Cloud",
+      "alt": "Toddler in a bath with the Moluk Plüi Rain Cloud: \"Bath-time rain shower\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-jumping-elephant.webp",
+      "caption": "Jumping Elephant",
+      "alt": "Girl on a BS Toys Jumping Elephant: \"Bounce into fun\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-oogi-family.webp",
+      "caption": "Oogi Family",
+      "alt": "Child behind a row of Moluk Oogi figures on a bath edge: \"Stretch, stick & play\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-giant-tumble-tower.webp",
+      "caption": "Giant Tumble Tower",
+      "alt": "Child beside a falling BS Toys Giant Tumble Tower: \"The stacking game, made giant\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-giant-tic-tac-toe.webp",
+      "caption": "Giant Tic Tac Toe",
+      "alt": "Two boys playing BS Toys Giant Tic Tac Toe on a rug"
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-pickleball-set.webp",
+      "caption": "Pickleball Set",
+      "alt": "Child playing with a BS Toys Pickleball Set: \"Serve, rally & play with a friend\""
+    },
+    {
+      "type": "image",
+      "file": "/assets/active-arabia/campaigns/eid-al-etihad-visit-store.webp",
+      "caption": "Store visit poster",
+      "alt": "Active Arabia store building in Dubai with the AED 55 gift card, redeemable on purchases above AED 300"
+    }
+  ],
+  "description": "Ten-poster campaign: a main offer poster, eight product posters (“Use your AED 55 gift card to take me home!”) and a store-visit poster.",
+  "contribution": "Campaign poster design",
+  "status": "published",
+  "date": "2026-11-28",
+  "tools": [],
+  "tags": [],
+  "order": 1,
+  "featured": false
+}
